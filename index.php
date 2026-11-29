@@ -53,7 +53,10 @@
     <main>
         <!-- Main content on the left side, sidebar on the right side. -->
         <!-- Main content takes up 70% of the width, sidebar takes up 30%. -->
-
+        <!-- Sidebar content can grab from any page, like recent blog posts or portfolio entries. -->
+        <!-- On specific pages, the sidebar can just show relevant content for that page. -->
+        <!-- But on index or non-specific pages (like 404 or whatever), it'll pull from all pages. -->
+        <!-- Just make sure it follows age gate policies once I implement that. -->
     </main>
 
     <footer>
