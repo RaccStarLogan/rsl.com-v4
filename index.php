@@ -4,19 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>RaccStarLogan</title>
+    <!-- TODO: have the title change depending on the page maybe defined by a php flag, adding " - RaccStarLogan" at end -->
+    <!-- ALSO TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/colors/rsl.css">
+    <!-- TODO: make the "colors" sheet change depending on php cookie "theme" -->
+    <!-- ALSO TODO: if theme is anything but what's defined, default to rsl-->
+    <link rel="favicon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="favicon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <meta name="description" content="The official website/blog for RaccStarLogan. Here you can find music, art, and other stuff. Keep an eye out for my passion project: REDRIFT!">
+    <!-- TODO: give each different page a different description relevant to the page, defined by a php flag maybe? -->
+    <meta name="keywords" content="RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT, furry funkers">
 </head>
 
 <body>
+    <header>
+        <div class="header-content">
+            <!-- Logo on the left side -->
+            <a href="index.php" class="logo"><img src="assets/images/headerlogo.svg" alt="RaccStarLogan"></a>
+            <!-- Navigation on the right, horizontal -->
+            <nav>
+                <ul>
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="links.php">Links</a></li>
+                    <li><a href="commissions.php">Commissions</a></li>
+                    <li><a href="blog.php">Blog</a></li>
+                    <li><a href="portfolio.php">Portfolio</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <?php include 'includes/header.php'; ?>
+    <main>
+        <!-- Main content on the left side, sidebar on the right side. -->
+        <!-- Main content takes up 70% of the width, sidebar takes up 30%. -->
+         
+    </main>
 
-    <?php
-    // This is a simple PHP script that outputs "Hello, World!" to the browser.
-    echo "Hello, World!";
-    ?>
-
-    <?php include 'includes/footer.php' ; ?>
+    <footer>
+        <!-- Footer is also a horizontal list, but should be centered too. -->
+        <ul>
+            <li>&copy; 2019-CurrentYear RaccStarLogan</li>
+            <!-- TODO: Automate CurrentYear so i don't have to change this shit every year -->
+            -
+            <li>All Rights Reserved</li>
+            -
+            <li><a href="mailto:contact@raccstarlogan.com">Contact Me</a></li>
+            -
+            <li><a href="placeholder">18+ Page</a></li>
+        </ul>
+    </footer>
 
 </body>
 
