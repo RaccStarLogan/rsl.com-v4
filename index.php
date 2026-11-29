@@ -8,6 +8,8 @@
 
     $keywords = "RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT, furry funkers";
 
+    $sidebarMode = "global";
+
 ?>
 
 <!-- TODO: seperate header, metadata (bootstrap?) and footer into their own files.-->
@@ -57,6 +59,15 @@
         <!-- On specific pages, the sidebar can just show relevant content for that page. -->
         <!-- But on index or non-specific pages (like 404 or whatever), it'll pull from all pages. -->
         <!-- Just make sure it follows age gate policies once I implement that. -->
+        
+        <section class="content">
+            Main Content
+        </section>
+
+        <aside class="sidebar">
+            Sidebar
+        </aside>
+        
     </main>
 
     <footer>
