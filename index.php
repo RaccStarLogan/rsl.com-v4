@@ -46,6 +46,7 @@
     <footer>
         <!-- Footer is also a horizontal list, but should be centered too. -->
         <ul>
+            <li><a href="index.php"><img src="assets/images/headerlogo.svg" alt="RaccStarLogan" style="width:100px;"></a></li>
             <li>&copy; 2019-<?= date("Y") ?> RaccStarLogan</li>
             <li>All Rights Reserved</li>
             <li><a href="mailto:contact@raccstarlogan.com">Contact Me</a></li>
