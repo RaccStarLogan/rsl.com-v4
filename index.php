@@ -11,14 +11,15 @@
     <link rel="stylesheet" href="assets/css/colors/rsl.css">
     <!-- TODO: make the "colors" sheet change depending on php cookie "theme" -->
     <!-- ALSO TODO: if theme is anything but what's defined, default to rsl-->
-    <link rel="favicon" href="assets/images/favicon.ico" type="image/x-icon">
-    <link rel="favicon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <meta name="description" content="The official website/blog for RaccStarLogan. Here you can find music, art, and other stuff. Keep an eye out for my passion project: REDRIFT!">
     <!-- TODO: give each different page a different description relevant to the page, defined by a php flag maybe? -->
     <meta name="keywords" content="RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT, furry funkers">
 </head>
 
 <body>
+    <!-- Body should take up 1850px width and be centered on the page. It should also have a drop shadow. -->
     <header>
         <div class="header-content">
             <!-- Logo on the left side -->
@@ -39,19 +40,15 @@
     <main>
         <!-- Main content on the left side, sidebar on the right side. -->
         <!-- Main content takes up 70% of the width, sidebar takes up 30%. -->
-         
+
     </main>
 
     <footer>
         <!-- Footer is also a horizontal list, but should be centered too. -->
         <ul>
-            <li>&copy; 2019-CurrentYear RaccStarLogan</li>
-            <!-- TODO: Automate CurrentYear so i don't have to change this shit every year -->
-            -
+            <li>&copy; 2019-<?= date("Y") ?> RaccStarLogan</li>
             <li>All Rights Reserved</li>
-            -
             <li><a href="mailto:contact@raccstarlogan.com">Contact Me</a></li>
-            -
             <li><a href="placeholder">18+ Page</a></li>
         </ul>
     </footer>
