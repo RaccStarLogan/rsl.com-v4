@@ -1,18 +1,22 @@
+<?php
+    $pageTitle = "Home";
+    $theme = "rsl";
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RaccStarLogan</title>
-    <!-- TODO: have the title change depending on the page maybe defined by a php flag, adding " - RaccStarLogan" at end -->
-    <!-- ALSO TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
+    <title><?= $pageTitle ?> - RaccStarLogan</title>
+    <!-- TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
     <link rel="stylesheet" href="assets/css/layout.css">
-    <link rel="stylesheet" href="assets/css/colors/rsl.css">
+    <link rel="stylesheet" href="assets/css/colors/<?= $theme ?>.css">
     <!-- TODO: make the "colors" sheet change depending on php cookie "theme" -->
     <!-- ALSO TODO: if theme is anything but what's defined, default to rsl-->
-    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
-    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/<?= $theme ?>/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/images/<?= $theme ?>/favicon.svg" type="image/svg+xml">
     <meta name="description" content="The official website/blog for RaccStarLogan. Here you can find music, art, and other stuff. Keep an eye out for my passion project: REDRIFT!">
     <!-- TODO: give each different page a different description relevant to the page, defined by a php flag maybe? -->
     <meta name="keywords" content="RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT, furry funkers">
@@ -23,7 +27,7 @@
     <header>
         <div class="header-content">
             <!-- Logo on the left side -->
-            <a href="index.php" class="logo"><img src="assets/images/headerlogo.svg" alt="RaccStarLogan"></a>
+            <a href="index.php" class="logo"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan"></a>
             <!-- Navigation on the right, horizontal -->
             <nav>
                 <ul>
@@ -46,7 +50,7 @@
     <footer>
         <!-- Footer is also a horizontal list, but should be centered too. -->
         <ul>
-            <li><a href="index.php"><img src="assets/images/headerlogo.svg" alt="RaccStarLogan" style="width:100px;"></a></li>
+            <li><a href="index.php"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan" style="width:100px;"></a></li>
             <li>&copy; 2019-<?= date("Y") ?> RaccStarLogan</li>
             <li>All Rights Reserved</li>
             <li><a href="mailto:contact@raccstarlogan.com">Contact Me</a></li>
