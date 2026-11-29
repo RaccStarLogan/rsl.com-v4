@@ -1,7 +1,16 @@
 <?php
+
     $pageTitle = "Home";
+
     $theme = "rsl";
+
+    $pageDescription = "The official website/blog for RaccStarLogan. Here you can find music, art, and other stuff. Keep an eye out for my passion project: REDRIFT!";
+
+    $keywords = "RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT, furry funkers";
+
 ?>
+
+<!-- TODO: seperate header, metadata (bootstrap?) and footer into their own files.-->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -13,13 +22,13 @@
     <!-- TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
     <link rel="stylesheet" href="assets/css/layout.css">
     <link rel="stylesheet" href="assets/css/colors/<?= $theme ?>.css">
-    <!-- TODO: make the "colors" sheet change depending on php cookie "theme" -->
-    <!-- ALSO TODO: if theme is anything but what's defined, default to rsl-->
+    <!-- TODO: if theme is anything but what's defined, default to rsl -->
     <link rel="icon" href="assets/images/<?= $theme ?>/favicon.ico" type="image/x-icon">
     <link rel="icon" href="assets/images/<?= $theme ?>/favicon.svg" type="image/svg+xml">
-    <meta name="description" content="The official website/blog for RaccStarLogan. Here you can find music, art, and other stuff. Keep an eye out for my passion project: REDRIFT!">
-    <!-- TODO: give each different page a different description relevant to the page, defined by a php flag maybe? -->
-    <meta name="keywords" content="RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT, furry funkers">
+    <meta name="description" content="<?= $pageDescription ?>">
+    <meta name="keywords" content="<?= $keywords ?>">
+    <meta name="author" content="Logan Foster">
+    <meta name="robots" content="index, follow">
 </head>
 
 <body>
@@ -32,7 +41,7 @@
             <nav>
                 <ul>
                     <li><a href="index.php">Home</a></li>
-                    <li><a href="links.php">Links</a></li>
+                    <li><a href="about.php">About</a></li>
                     <li><a href="commissions.php">Commissions</a></li>
                     <li><a href="blog.php">Blog</a></li>
                     <li><a href="portfolio.php">Portfolio</a></li>
