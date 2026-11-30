@@ -33,7 +33,7 @@ a:hover {
   width: 100%;
   margin: 0 auto;
 
-  background: var(--bg-body);
+  background: var(--body-bg);
 
   box-shadow: 0 0 15px #00000080;
 
@@ -82,6 +82,7 @@ header {
   padding: 1rem;
   border-bottom: 4px solid var(--border);
   background-color: var(--header-bg);
+  backdrop-filter: blur(10px);
 }
 
 .logo img {

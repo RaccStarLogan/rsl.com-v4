@@ -1,12 +1,13 @@
 :root {
 
-    --backdrop: #1b203b;
+    --backdrop: #060e2b;
     --surface: #1d3356;
     --surface-alt: #132a52;
 
+    --body-bg: #1c2240;
     --post-card-bg: #132a52;
     --sidebar-bg: #132a52;
-    --header-bg: #060e2b;
+    --header-bg: #1b203bbf;
     --footer-bg: #400e1a;
     --button-bg: #132a52;
 

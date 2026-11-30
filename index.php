@@ -147,7 +147,7 @@
 
         <footer>
             <!-- Footer is also a horizontal list, but should be centered too. -->
-            <a href="index.php"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan" style="height:60px;"></a>
+            <a href="index.php"><img src="assets/images/rsl/headerlogo.svg" alt="RaccStarLogan" style="height:60px;"></a>
             <ul>
                 <li>&copy; 2019-<?= date("Y") ?> RaccStarLogan</li>
                 <li>All Rights Reserved</li>
