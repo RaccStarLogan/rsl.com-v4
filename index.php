@@ -5,8 +5,6 @@ $pageTitle = "Home";
 
 $keywords .= ", home, index";
 
-$sidebarMode = "global";
-
 $separator = " ~ ";
 
 include 'includes/header.php';

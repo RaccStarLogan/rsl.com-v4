@@ -8,7 +8,7 @@
 
     $keywords = "RaccStarLogan, Raccoon, Rockstar, Logan, NotHereBoi, music, portfolio, art, furry, blog, personal, website, REDRIFT";
 
-    $sidebarMode = "";
+    $sidebarMode = "global";
 
     $bannerImage = "assets/images/" . $theme . "/default-banner.png";
 
