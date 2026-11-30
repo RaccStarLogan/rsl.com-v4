@@ -7,7 +7,7 @@ $keywords .= ", home, index";
 
 $sidebarMode = "global";
 
-$seperator = " ~ ";
+$separator = " ~ ";
 
 include 'includes/header.php';
 ?>

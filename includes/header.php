@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $pageTitle ?><?= $seperator ?>RaccStarLogan</title>
+    <title><?= $pageTitle ?><?= $separator ?>RaccStarLogan</title>
     <!-- TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
     <link rel="stylesheet" href="assets/css/layout.css">
     <link rel="stylesheet" href="assets/css/colors/<?= $theme ?>.css">
@@ -16,6 +16,12 @@
     <meta name="author" content="Logan Foster">
     <meta name="robots" content="index, follow">
 </head>
+
+<style>
+    :root {
+        --footer-separator: "<?= $separator ?>";
+    }
+</style>
 
 <body>
     

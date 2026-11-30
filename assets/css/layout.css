@@ -104,6 +104,7 @@ footer {
     margin-top: auto;
     padding: 1rem;
     border-top: 4px solid var(--footer-border);
+    content: var(--footer-separator);
     text-align: center;
     background-color: var(--footer-bg);
     color: var(--footer-text);

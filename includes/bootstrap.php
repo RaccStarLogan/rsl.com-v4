@@ -12,6 +12,6 @@
 
     $bannerImage = "assets/images/" . $theme . "/default-banner.png";
 
-    $seperator = "";
+    $separator = "";
 
 ?>
