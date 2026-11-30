@@ -61,7 +61,36 @@
         <main>
             
             <section class="content">
-                Main Content
+
+                <article class="post-card">
+
+                    <div class="post-header">
+
+                        <img class="post-avatar" src="assets/images/<?= $theme ?>/post-avatar.png" alt="RaccStarLogan">
+
+                        <div>
+
+                            <h2 class="post-title">Post Title</h2>
+                            <p class="post-metadata">Metadata or flavor text</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="post-content">
+
+                        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+
+                    </div>
+
+                    <div class="post-actions">
+
+                        <a href="#">Read More</a>
+                        
+                    </div>
+
+                </article>
+
             </section>
 
             <!-- Sidebar content can grab from any page, like recent blog posts or portfolio entries. -->
