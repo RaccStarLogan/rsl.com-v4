@@ -23,7 +23,9 @@ main {
   flex: 1;
 
   display: flex;
-  gap: 1rem;
+  gap: 0.5rem;
+
+  padding: 0.5rem;
 }
 
 .content {
@@ -96,7 +98,7 @@ footer li:not(:last-child)::after {
 }
 
 .post-card {
-    padding: 1rem;
+    padding: 0.5rem;
     border: 4px solid var(--border);
     background: var(--post-card-bg);
     margin-bottom: 1rem;
@@ -159,4 +161,17 @@ footer li:not(:last-child)::after {
 .sidebar-widget h3 {
     margin-top: 0;
     margin-bottom: 0.75rem;
+}
+
+.sidebar-widget ul {
+    padding-left: 1rem;
+}
+
+.sidebar-widget li {
+    margin-bottom: 0.75rem;
+}
+
+.sidebar-widget p {
+    margin: 0;
+    font-weight: bold;
 }
