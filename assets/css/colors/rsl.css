@@ -1,21 +1,22 @@
 :root {
 
-    --backdrop: #f0f0f0;
-    --surface: #ffffff;
-    --surface-alt: #f5f5f5;
+    --backdrop: #1b203b;
+    --surface: #1d3356;
+    --surface-alt: #132a52;
 
-    --post-card-bg: #ffffff;
-    --sidebar-bg: #f5f5f5;
-    --header-bg: #ffffff;
-    --footer-bg: #f5f5f5;
-    --button-bg: #f5f5f5;
+    --post-card-bg: #132a52;
+    --sidebar-bg: #132a52;
+    --header-bg: #060e2b;
+    --footer-bg: #400e1a;
+    --button-bg: #132a52;
 
-    --text: #000000;
-    --text-muted: #666666;
+    --text: #c0e0ff;
+    --text-muted: #7a96b8;
+    --footer-text: #ffbfcf;
 
-    --border: #cccccc;
-    --footer-border: #cccccc;
+    --border: #c0e0ff;
+    --footer-border: #a4203c;
 
-    --accent: #007bff;
-    
+    --link: #a0c0ff;
+
 }
