@@ -22,7 +22,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $pageTitle ?> - RaccStarLogan</title>
+    <title><?= $pageTitle ?> ~ RaccStarLogan</title>
     <!-- TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
     <link rel="stylesheet" href="assets/css/layout.css">
     <link rel="stylesheet" href="assets/css/colors/<?= $theme ?>.css">
@@ -86,7 +86,7 @@
                     <div class="post-actions">
 
                         <a href="#">Read More</a>
-                        
+
                     </div>
 
                 </article>

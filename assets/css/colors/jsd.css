@@ -1,0 +1,21 @@
+:root {
+
+    --backdrop: #f0f0f0;
+    --surface: #ffffff;
+    --surface-alt: #f5f5f5;
+
+    --post-card-bg: #ffffff;
+    --sidebar-bg: #f5f5f5;
+    --header-bg: #ffffff;
+    --footer-bg: #f5f5f5;
+    --button-bg: #f5f5f5;
+
+    --text: #000000;
+    --text-muted: #666666;
+
+    --border: #cccccc;
+    --footer-border: #cccccc;
+
+    --accent: #007bff;
+    
+}
