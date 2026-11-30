@@ -10,6 +10,8 @@
 
     $sidebarMode = "global";
 
+    $bannerImage = "assets/images/" . $theme . "/default-banner.png";
+
 ?>
 
 <!-- TODO: seperate header, metadata (bootstrap?) and footer into their own files.-->
@@ -52,7 +54,9 @@
             </div>
         </header>
 
-        <!-- Add a banner here, i forgot oops -->
+        <section class="banner">
+            <img src="<?= $bannerImage ?>" alt="Banner">
+        </section>
 
         <main>
             
