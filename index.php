@@ -34,14 +34,12 @@
 </head>
 
 <body>
-    <!-- Body should take up 1850px width and be centered on the page. It should also have a drop shadow. -->
+    
     <div class="page-container">
             
         <header>
             <div class="header-content">
-                <!-- Logo on the left side -->
                 <a href="index.php" class="logo"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan"></a>
-                <!-- Navigation on the right, horizontal -->
                 <nav>                
                     <ul>
                         <li><a href="index.php">Home</a></li>
@@ -54,17 +52,18 @@
             </div>
         </header>
 
+        <!-- Add a banner here, i forgot oops -->
+
         <main>
-            <!-- Main content on the left side, sidebar on the right side. -->
-            <!-- Main content takes up 80% of the width, sidebar takes up 20%. -->
-            <!-- Sidebar content can grab from any page, like recent blog posts or portfolio entries. -->
-            <!-- On specific pages, the sidebar can just show relevant content for that page. -->
-            <!-- But on index or non-specific pages (like 404 or whatever), it'll pull from all pages. -->
-            <!-- Just make sure it follows age gate policies once I implement that. -->
             
             <section class="content">
                 Main Content
             </section>
+
+            <!-- Sidebar content can grab from any page, like recent blog posts or portfolio entries. -->
+            <!-- On specific pages, the sidebar can just show relevant content for that page. -->
+            <!-- But on index or non-specific pages (like 404 or whatever), it'll pull from all pages. -->
+            <!-- Just make sure it follows age gate policies once I implement that. -->
 
             <aside class="sidebar">
                 Sidebar
@@ -75,7 +74,7 @@
         <footer>
             <!-- Footer is also a horizontal list, but should be centered too. -->
             <ul>
-                <li><a href="index.php"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan" style="width:100px;"></a></li>
+                <li><a href="index.php"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan" style="height:60px;"></a></li>
                 <li>&copy; 2019-<?= date("Y") ?> RaccStarLogan</li>
                 <li>All Rights Reserved</li>
                 <li><a href="mailto:contact@raccstarlogan.com">Contact Me</a></li>
