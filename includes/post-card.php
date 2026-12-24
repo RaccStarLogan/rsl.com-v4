@@ -2,7 +2,7 @@
 
 	<div class="post-header">
 	
-		<img class="post-avatar" src="<?= $postAvatar ?>" alt="<?= htmlspecialchars($postAuthor, ENT_QUOTES, 'UTF-8') ?>">
+		<img class="post-avatar" src="<?= htmlspecialchars($postAvatar, ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($postAuthor, ENT_QUOTES, 'UTF-8') ?>">
 		
 		<div>
 			<h2 class="post-title"><?= htmlspecialchars($postTitle, ENT_QUOTES, 'UTF-8') ?></h2>
@@ -13,13 +13,13 @@
 	
 	<div class="post-content">
 	
-		<p><?= $postContent ?></p>
+		<p><?= htmlspecialchars($postContent, ENT_QUOTES, 'UTF-8') ?></p>
 		
 	</div>
 	
 	<div class="post-actions">
 	
-		<a href="<?= $postLink ?>">Read More</a>
+		<a href="<?= htmlspecialchars($postLink, ENT_QUOTES, 'UT-8') ?>">Read More</a>
 		
 	</div>
 	

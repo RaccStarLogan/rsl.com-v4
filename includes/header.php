@@ -4,8 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $pageTitle ?><?= $separator ?>RaccStarLogan</title>
-    <!-- TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl -->
+    <title>
+        <?= $pageTitle ?>
+        <?= $separator ?>
+        <?= $siteName ?>
+    </title>
     <link rel="stylesheet" href="assets/css/layout.css">
     <link rel="stylesheet" href="assets/css/colors/<?= $theme ?>.css">
     <!-- TODO: if theme is anything but what's defined, default to rsl -->
@@ -28,7 +31,7 @@
         
 <header>
     <div class="header-content">
-        <a href="index.php" class="logo"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="RaccStarLogan"></a>
+        <a href="index.php" class="logo"><img src="assets/images/<?= $theme ?>/headerlogo.svg" alt="<?= $siteName ?>"></a>
         <nav>                
             <ul>
                 <li><a href="index.php">Home</a></li>

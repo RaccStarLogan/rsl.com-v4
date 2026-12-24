@@ -5,8 +5,6 @@ $pageTitle = "Home";
 
 $keywords .= ", home, index";
 
-$separator = " ~ ";
-
 include 'includes/header.php';
 ?>
 
@@ -17,12 +15,15 @@ include 'includes/header.php';
         <?php
         
         $postAvatar = "assets/images/$theme/post-avatar.png";
-        $postAuthor = "RaccStarLogan";
-        // TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl
-        $postTitle = "Post Title";
-        $postMetadata = "Metadata or flavor text";
-        $postContent = "Lorem ipsum dolor sit amet, consectetur adipiscing elit...";
-        $postLink = "#";
+        $postAuthor = "$siteName";
+        $postTitle = "About Me";
+        $postMetadata = "Get to know me a little!";
+        $postContent = match ($theme) {
+            "rsl" => "Howdy! I'm Logan, a raccoon on the internet who does stuff and people think that's cool :D",
+            "jsd" => "Howdy! I'm Jesper, a fatass dragon on the internet who does stuff and people think that's weird :p",
+            default => "Howdy! You're probably looking at this site wrong, there's no assigned theme so IDK if you want to know about my SFW or NSFW stuff."
+        };
+        $postLink = "about.php";
         
         include 'includes/post-card.php';
         
@@ -30,16 +31,7 @@ include 'includes/header.php';
 
     </section>
 
-    <!-- Sidebar content can grab from any page, like recent blog posts or portfolio entries. -->
-    <!-- On specific pages, the sidebar can just show relevant content for that page. -->
-    <!-- But on index or non-specific pages (like 404 or whatever), it'll pull from all pages. -->
-    <!-- Just make sure it follows age gate policies once I implement that. -->
-
-    <aside class="sidebar">
-        
-        <?php include 'includes/sidebar.php'; ?>
-
-    </aside>
+    <?php include 'includes/sidebar.php'; ?>
 
 </main>
 
