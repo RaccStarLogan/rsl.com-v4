@@ -20,10 +20,11 @@ include 'includes/header.php';
         $postMetadata = "Get to know me a little!";
         $postContent = match ($theme) {
             "rsl" => "Howdy! I'm Logan, a raccoon on the internet who does stuff and people think that's cool :D",
-            "jsd" => "Howdy! I'm Jesper, a fatass dragon on the internet who does stuff and people think that's weird :p",
+            "jsd" => "Howdy! I'm Jesper, a fatass dragon on the internet who does stuff and people think that's weird but cool :p",
             default => "Howdy! I'm Logan, a raccoon on the internet who does stuff and people think that's cool :D",
         };
         $postLink = "about.php";
+        $isFullPost = false;
         
         include 'includes/post-card.php';
         
