@@ -15,13 +15,12 @@
     <meta name="keywords" content="<?= $keywords ?>">
     <meta name="author" content="Logan Foster">
     <meta name="robots" content="index, follow">
-</head>
-
-<style>
+    <style>
     :root {
         --footer-separator: "<?= $separator ?>";
     }
-</style>
+    </style>
+</head>
 
 <body>
     
