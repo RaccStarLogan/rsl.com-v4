@@ -21,7 +21,7 @@ include 'includes/header.php';
         $postContent = match ($theme) {
             "rsl" => "Howdy! I'm Logan, a raccoon on the internet who does stuff and people think that's cool :D",
             "jsd" => "Howdy! I'm Jesper, a fatass dragon on the internet who does stuff and people think that's weird :p",
-            default => "Howdy! You're probably looking at this site wrong, there's no assigned theme so IDK if you want to know about my SFW or NSFW stuff."
+            default => "Howdy! I'm Logan, a raccoon on the internet who does stuff and people think that's cool :D",
         };
         $postLink = "about.php";
         

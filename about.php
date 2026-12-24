@@ -14,7 +14,7 @@ include 'includes/header.php';
 		<?php
 		
 		$postAvatar = "assets/images/$theme/post-avatar.png";
-		$postAuthor = "RaccStarLogan";
+		$postAuthor = $siteName;
 		// TODO: change out RaccStarLogan with Jesper Skulldragon if theme is jsd instead of rsl
 		$postTitle = "About Me";
 		$postMetadata = "Get to know me a little!";
