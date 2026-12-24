@@ -57,9 +57,9 @@
 	<ul>
 		<li>
 			<a class="post-title" href="#">Placeholder</a>
-			<p class="post-metadata">Placeholder</b>
+			<p class="post-metadata">Placeholder</p>
 		</li>
-	<ul>
+	</ul>
 
 </section>
 

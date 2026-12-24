@@ -7,8 +7,6 @@ $keywords .= ", home, index";
 
 $separator = " ~ ";
 
-$sidebarMode = "contextual";
-
 include 'includes/header.php';
 ?>
 

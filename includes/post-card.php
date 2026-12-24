@@ -2,11 +2,11 @@
 
 	<div class="post-header">
 	
-		<img class="post-avatar" src="<?= $postAvatar ?>" alt="<? $postAuthor ?>">
+		<img class="post-avatar" src="<?= $postAvatar ?>" alt="<?= htmlspecialchars($postAuthor, ENT_QUOTES, 'UTF-8') ?>">
 		
 		<div>
-			<h2 class="post-title"><?= $postTitle ?></h2>
-			<p class="post-metadata"><?= $postMetadata ?></p>
+			<h2 class="post-title"><?= htmlspecialchars($postTitle, ENT_QUOTES, 'UTF-8') ?></h2>
+			<p class="post-metadata"><?= htmlspecialchars($postMetadata, ENT_QUOTES, 'UTF-8') ?></p>
 		</div>
 		
 	</div>
